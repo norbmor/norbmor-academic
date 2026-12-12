@@ -2,7 +2,7 @@
 title: "Conferences"
 ---
 
-* <i class="text-primary bi bi-mic me-1"></i> **2026**. «Elipsis y asimetría de género en español: un estudio experimental sobre el choque de rasgos y el rescate pronominal», [*I Simposio Internacional «Aproximaciones aplicadas al estudio del género gramatical»*](https://siaaeg1.wixsite.com/inicio), Universidad de León, León, 26–27 de noviembre de 2026.
+* <i class="text-primary bi bi-mic me-1"></i> **2026**. «Elipsis y asimetría de género en español: un estudio experimental sobre el choque de rasgos y el rescate pronominal», [*I Simposio Internacional «Aproximaciones aplicadas al estudio del género gramatical»*](https://siaaeg1.wixsite.com/siaaeg1), Universidad de León, León, 26–27 de noviembre de 2026.
 * <i class="text-primary bi bi-mic me-1"></i> **2026**. «Sintaxis avanzada con revisión por pares generativa. Uso responsable de la IA en la educación superior», [*I Jornadas internacionales PalabrIA*](https://eventos.uc3m.es/144479/detail/i-jornadas-internacionales-palabria.html), Universidad Carlos III de Madrid, Getafe, 9 de abril de 2026. [PDF](/files/2026_palabria_main.pdf)
 * <i class="text-primary bi bi-mic me-1"></i> **2025**. «Grammatical resources for gender visibility: coordination of gender-marked determiners in Romance», *Going Romance 2025. Workshop: Gender in Romance languages. Exploring how formal approaches can inform communication policies*, 3–5 December 2025, Venice, Ca’Foscari University. [PDF](/files/para_handout_SLIDES-2up.pdf)
 * <i class="text-primary bi bi-mic me-1"></i> **2025**. «The syntax and semantics of D&D coordination». Poster presented at the *34th Colloquium on Generative Grammar*, UNED, Madrid, June, 7–9. [PDF](/files/posterA4-references.pdf)
